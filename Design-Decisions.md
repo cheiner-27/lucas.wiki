@@ -1,3 +1,5 @@
+[Return Home](https://github.com/cheiner-27/lucas/wiki)
+
 Bolded options are finalized
 
 ### Core Gameplay Loop
