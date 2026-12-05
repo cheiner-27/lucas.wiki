@@ -4,7 +4,7 @@
 
 Going to use this for planning, open questions, playtesting notes, and anything else that needs a place to be written down for collaboration.
 
-* Roadmap
-* Questions
-* Design decisions
+* [Roadmap](https://github.com/cheiner-27/lucas/wiki/Roadmap)
+* [Questions](https://github.com/cheiner-27/lucas/wiki/Open-Questions)
+* [Design Decisions](https://github.com/cheiner-27/lucas/wiki/Design-Decisions)
 * Playtesting notes
