@@ -7,4 +7,4 @@ Going to use this for planning, open questions, playtesting notes, and anything 
 * [Roadmap](https://github.com/cheiner-27/lucas/wiki/Roadmap)
 * [Questions](https://github.com/cheiner-27/lucas/wiki/Open-Questions)
 * [Design Decisions](https://github.com/cheiner-27/lucas/wiki/Design-Decisions)
-* Playtesting notes
+* [Playtesting Notes](https://github.com/cheiner-27/lucas/wiki/Playtesting-Notes)
