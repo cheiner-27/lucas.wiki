@@ -1,5 +1,3 @@
-## Roadmap
-
 [Return Home](https://github.com/cheiner-27/lucas/wiki)
 
 * Pre-alpha
@@ -11,7 +9,10 @@
    * First rough pass of movement
 
 * Alpha
+   * Lorem ipsum
 
 * Beta
+   * Lorem ipsum
 
 * 1.0
+   * Lorem ipsum
