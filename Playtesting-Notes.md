@@ -6,7 +6,7 @@
 
 * Spells
    * First impressions of crafting + access schemes
-      - asdf
+      - Hotbar + Menu: Feels like a lot of extra button presses 
 
 * Controls
    * Just make the side menu option configurable for both its open menu and its invoke keys
