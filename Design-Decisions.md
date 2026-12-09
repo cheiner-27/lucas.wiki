@@ -5,6 +5,9 @@ Bolded options are finalized
 ### Core Gameplay Loop
 * Roguelite
 * Levels of different designs to test different strengths
+* Mid-Run Upgrades
+   * Option A.1: Basic stuff like damage and range
+   * Option A.2: Application of glyphs. Things like school, form (shape), and behavior
 
 ### Meta Gameplay Loop
 * Most players should be reliant on progression to beat the highest difficulties
