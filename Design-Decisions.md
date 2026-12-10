@@ -22,8 +22,10 @@ Bolded options are finalized
 ### Spells
 * Option A.1: (current): Choose different elements to combine
 * Option A.2: Schools of magic + elements
+* Option A.3: Players start with the elements and then get runes as upgrades to change the spells
 * Option B.1: Players get 1 active to manage and 1 or more passives
 * Option B.2: Players can put up to X spells in a bar they can scroll through
+* Option B.3: Players get anumber of passives and only movement is active
 
 ### Enemies
 
